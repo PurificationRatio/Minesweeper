@@ -1,0 +1,30 @@
+// Minesweeper.rc - ресурсы приложения: иконка и сведения о версии
+#include <windows.h>
+#include "app_resource.h"
+
+// Иконка: используется для файла .exe, значка на панели задач и заголовка окна
+IDI_APP ICON "icon.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Minesweeper (Sapyor)"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "Minesweeper"
+            VALUE "OriginalFilename", "Minesweeper.exe"
+            VALUE "ProductName", "Minesweeper"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
